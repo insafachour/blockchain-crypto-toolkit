@@ -37,3 +37,26 @@ cryptographic security of either algorithm.
 | Original message | Valid |
 | Modified message | Invalid |
 | Forged signature | Invalid |
+
+## Merkle Trees and Proofs
+
+### Features
+- Dynamic binary Merkle tree construction
+- Merkle root calculation
+- Automatic inclusion proof generation
+- Transaction inclusion verification
+
+### Proof Scalability
+
+| Transactions | Proof hashes |
+|-------------:|-------------:|
+| 4            | 2            |
+| 16           | 4            |
+| 256          | 8            |
+| 1024         | 10           |
+| 65536        | 16           |
+
+The proof size grows logarithmically: O(log n).
+
+This educational implementation demonstrates
+efficient data integrity and inclusion verification.
