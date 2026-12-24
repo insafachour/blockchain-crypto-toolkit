@@ -60,3 +60,19 @@ The proof size grows logarithmically: O(log n).
 
 This educational implementation demonstrates
 efficient data integrity and inclusion verification.
+
+## Mini Blockchain and Consensus Models
+
+### Features
+- Block creation and hash chaining
+- Blockchain integrity verification
+- Transaction tampering detection
+- Proof of Work simulation
+- Mining difficulty experiment
+- Proof of Stake selection simulation
+- Simplified slashing mechanism
+
+### Limitations
+This educational implementation does not include
+a distributed peer-to-peer network or a production
+consensus protocol.
