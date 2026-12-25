@@ -94,3 +94,17 @@ Node.js, ethers.js, Alchemy, JSON-RPC and Ethereum.
 ### Limitations
 Transaction tracing requires Debug API access.
 Transaction signing is demonstrated offline.
+
+## Smart Contract Security Laboratory
+
+### Features
+- Broken access control demonstration
+- Secure access control implementation
+- Role-Based Access Control with OpenZeppelin
+- Automated Solidity security tests
+- Fuzz testing
+- Role revocation verification
+- Privilege escalation prevention
+
+### Tools
+Solidity, Hardhat 3, OpenZeppelin.
