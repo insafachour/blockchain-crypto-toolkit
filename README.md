@@ -76,3 +76,21 @@ efficient data integrity and inclusion verification.
 This educational implementation does not include
 a distributed peer-to-peer network or a production
 consensus protocol.
+
+## Ethereum Transactions
+
+### Features
+- Ethereum Sepolia connectivity through Alchemy
+- Block and transaction inspection
+- Transaction receipt analysis
+- ABI encoding and decoding
+- Function selector calculation
+- Smart contract event inspection
+- Offline transaction signing and sender recovery
+
+### Technologies
+Node.js, ethers.js, Alchemy, JSON-RPC and Ethereum.
+
+### Limitations
+Transaction tracing requires Debug API access.
+Transaction signing is demonstrated offline.
